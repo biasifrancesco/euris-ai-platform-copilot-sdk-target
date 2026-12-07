@@ -1,6 +1,6 @@
 # Coffee Break – repository dimostrativo
 
-Repository bersaglio del POC di sviluppo avviato dall'agente Euris. La solution `CoffeeBreak.slnx` non contiene ancora progetti: il codice dell'API lo scrive un worker con Copilot SDK in un branch dedicato e lo propone con una pull request draft.
+Repository bersaglio del POC di sviluppo avviato dall'agente Euris. La solution `CoffeeBreak.slnx` contiene la [Coffee Break API](src/CoffeeBreak.Api/README.md): il codice dell'API lo ha scritto un worker con Copilot SDK in un branch dedicato e lo propone con una pull request draft.
 
 ## Struttura
 

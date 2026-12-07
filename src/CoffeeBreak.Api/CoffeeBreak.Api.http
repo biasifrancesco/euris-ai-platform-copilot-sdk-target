@@ -1,0 +1,22 @@
+@host = http://localhost:5080
+
+### Menu
+GET {{host}}/menu
+
+### Ordina 2 cappuccini
+POST {{host}}/orders
+Content-Type: application/json
+
+{ "drinkId": "cappuccino", "quantity": 2 }
+
+### Ordina un espresso (quantità 1 di default)
+POST {{host}}/orders
+Content-Type: application/json
+
+{ "drinkId": "espresso" }
+
+### Bevanda sconosciuta -> 400
+POST {{host}}/orders
+Content-Type: application/json
+
+{ "drinkId": "tè" }
